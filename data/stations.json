@@ -1,0 +1,416 @@
+[
+  {
+    "id": "gz-traffic-1061",
+    "name": "广州交通广播 FM106.1",
+    "group": "广州",
+    "city": "广州",
+    "frequency": "FM 106.1",
+    "tagline": "广州车主常用的实时交通台",
+    "description": "适合广州本地开车与通勤场景，重点关注交通路况、实时提醒和出行服务类内容。",
+    "coverImage": "/api/covers/gz-traffic-1061.svg",
+    "accentColor": "#dc2626",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/4955/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "交通",
+      "广州",
+      "通勤"
+    ]
+  },
+  {
+    "id": "gz-auto-1027",
+    "name": "广州汽车音乐 FM102.7",
+    "group": "广州",
+    "city": "广州",
+    "frequency": "FM 102.7",
+    "tagline": "车上很好听的音乐广播",
+    "description": "广州本地偏音乐和车生活气质的频率，适合通勤、驾车和想听流行音乐的时候打开。",
+    "coverImage": "/api/covers/gz-auto-1027.svg",
+    "accentColor": "#ef4444",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/20192/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "广州",
+      "音乐",
+      "汽车"
+    ]
+  },
+  {
+    "id": "yc-traffic-1052",
+    "name": "羊城交通广播 FM105.2",
+    "group": "广东省",
+    "city": "广州",
+    "frequency": "FM 105.2",
+    "tagline": "珠三角通勤和路况助手",
+    "description": "在珠三角区域覆盖面很广，适合开车出行时持续收听，关注交通、路况和城市生活服务。",
+    "coverImage": "/api/covers/yc-traffic-1052.svg",
+    "accentColor": "#38bdf8",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/1262/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "交通",
+      "珠三角",
+      "路况"
+    ]
+  },
+  {
+    "id": "gz-myfm-880",
+    "name": "广州MYFM 88.0",
+    "group": "广州",
+    "city": "广州",
+    "frequency": "FM 88.0",
+    "tagline": "流行音乐和都市陪伴",
+    "description": "适合长时间做背景音的流行音乐电台，节奏轻快，适合工作、学习和日常休闲收听。",
+    "coverImage": "/api/covers/gz-myfm-880.svg",
+    "accentColor": "#f43f5e",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/20194/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "广州",
+      "音乐",
+      "流行"
+    ]
+  },
+  {
+    "id": "zs-radio-888",
+    "name": "中山电台 FM88.8",
+    "group": "中山",
+    "city": "中山",
+    "frequency": "FM 88.8",
+    "tagline": "中山本地综合广播",
+    "description": "覆盖中山本地城市内容和陪伴型节目，适合希望听到本地声音的用户。",
+    "coverImage": "/api/covers/zs-radio-888.svg",
+    "accentColor": "#a855f7",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022379/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "中山",
+      "综合",
+      "本地"
+    ]
+  },
+  {
+    "id": "gd-music-993",
+    "name": "广东音乐之声 FM99.3",
+    "group": "广东省",
+    "city": "广州",
+    "frequency": "FM 99.3",
+    "tagline": "音乐为主的轻松陪伴电台",
+    "description": "适合当作全天背景音播放，主打音乐内容与轻松陪伴型节目，切换时也很适合作为默认台。",
+    "coverImage": "/api/covers/gd-music-993.svg",
+    "accentColor": "#0ea5e9",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/1260/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "音乐",
+      "广东",
+      "陪伴"
+    ]
+  },
+  {
+    "id": "sz-music-971",
+    "name": "深圳音乐广播 FM97.1",
+    "group": "深圳",
+    "city": "深圳",
+    "frequency": "FM 97.1",
+    "tagline": "节奏轻快的深圳音乐台",
+    "description": "适合做日常背景音收听，偏音乐和轻松陪伴型内容，切换到它时界面也会展示专属封面。",
+    "coverImage": "/api/covers/sz-music-971.svg",
+    "accentColor": "#8b5cf6",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022428/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "深圳",
+      "音乐",
+      "陪伴"
+    ]
+  },
+  {
+    "id": "gd-city-1036",
+    "name": "广东城市之声 FM103.6",
+    "group": "广东省",
+    "city": "广州",
+    "frequency": "FM 103.6",
+    "tagline": "城市生活方式和热门话题",
+    "description": "偏都市生活与城市热点，适合想听轻内容、生活资讯和城市陪伴节目的场景。",
+    "coverImage": "/api/covers/gd-city-1036.svg",
+    "accentColor": "#06b6d4",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/469/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "城市",
+      "生活",
+      "广东"
+    ]
+  },
+  {
+    "id": "dg-news-1008",
+    "name": "东莞新闻综合 FM100.8",
+    "group": "东莞",
+    "city": "东莞",
+    "frequency": "FM 100.8",
+    "tagline": "本地新闻和城市综合资讯",
+    "description": "关注东莞城市新闻、民生资讯与综合节目，适合想快速了解本地动态的收听场景。",
+    "coverImage": "/api/covers/dg-news-1008.svg",
+    "accentColor": "#f59e0b",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022402/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "新闻",
+      "综合",
+      "东莞"
+    ]
+  },
+  {
+    "id": "dg-traffic-1075",
+    "name": "东莞交通广播 FM107.5",
+    "group": "东莞",
+    "city": "东莞",
+    "frequency": "FM 107.5",
+    "tagline": "通勤路况与出行提醒",
+    "description": "面向东莞本地车主和通勤人群，适合上班路上收听，重点覆盖交通播报、实时出行和城市信息。",
+    "coverImage": "/api/covers/dg-traffic-1075.svg",
+    "accentColor": "#f97316",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022403/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "交通",
+      "路况",
+      "东莞"
+    ]
+  },
+  {
+    "id": "fs-radio-946",
+    "name": "佛山电台 FM94.6",
+    "group": "佛山",
+    "city": "佛山",
+    "frequency": "FM 94.6",
+    "tagline": "佛山本地陪伴型广播",
+    "description": "覆盖佛山本地资讯、城市话题和陪伴型节目，适合工作与日常生活中长期收听。",
+    "coverImage": "/api/covers/fs-radio-946.svg",
+    "accentColor": "#22c55e",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022389/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "佛山",
+      "综合",
+      "陪伴"
+    ]
+  },
+  {
+    "id": "fs-traffic-985",
+    "name": "佛山交通广播 FM98.5",
+    "group": "佛山",
+    "city": "佛山",
+    "frequency": "FM 98.5",
+    "tagline": "聚焦佛山路况与车生活",
+    "description": "主打佛山本地交通信息、路况提醒和车主内容，适合开车与出行时收听。",
+    "coverImage": "/api/covers/fs-traffic-985.svg",
+    "accentColor": "#16a34a",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022395/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "交通",
+      "佛山",
+      "路况"
+    ]
+  },
+  {
+    "id": "gd-news-914",
+    "name": "广东新闻广播 FM91.4",
+    "group": "广东省",
+    "city": "广州",
+    "frequency": "FM 91.4",
+    "tagline": "省级新闻资讯主频",
+    "description": "以广东省级新闻、时政资讯和权威播报为主，适合希望快速获取全省信息的收听需求。",
+    "coverImage": "/api/covers/gd-news-914.svg",
+    "accentColor": "#3b82f6",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/1254/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "新闻",
+      "广东",
+      "资讯"
+    ]
+  },
+  {
+    "id": "zs-traffic-1075",
+    "name": "中山交通广播 FM107.5",
+    "group": "中山",
+    "city": "中山",
+    "frequency": "FM 107.5",
+    "tagline": "中山路况与本地出行信息",
+    "description": "更适合开车和出行场景，聚焦交通、实时路况和本地服务提醒。",
+    "coverImage": "/api/covers/zs-traffic-1075.svg",
+    "accentColor": "#9333ea",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022380/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "中山",
+      "交通",
+      "路况"
+    ]
+  },
+  {
+    "id": "zj-economy-974",
+    "name": "珠江经济广播 FM97.4",
+    "group": "广东省",
+    "city": "广州",
+    "frequency": "FM 97.4",
+    "tagline": "财经视角和城市消费资讯",
+    "description": "关注经济、消费、商业与城市生活话题，适合偏好财经内容和资讯节目的听众。",
+    "coverImage": "/api/covers/zj-economy-974.svg",
+    "accentColor": "#14b8a6",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/1259/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "财经",
+      "经济",
+      "广东"
+    ]
+  },
+  {
+    "id": "gz-news-962",
+    "name": "广州新闻资讯 FM96.2",
+    "group": "广州",
+    "city": "广州",
+    "frequency": "FM 96.2",
+    "tagline": "广州本地新闻资讯入口",
+    "description": "聚焦广州本地新闻、城市热点与资讯内容，适合了解当天广州发生了什么。",
+    "coverImage": "/api/covers/gz-news-962.svg",
+    "accentColor": "#fb7185",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/4848/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "新闻",
+      "广州",
+      "资讯"
+    ]
+  },
+  {
+    "id": "sz-news-898",
+    "name": "深圳新闻广播 FM89.8",
+    "group": "深圳",
+    "city": "深圳",
+    "frequency": "FM 89.8",
+    "tagline": "深圳即时新闻和城市资讯",
+    "description": "适合快速了解深圳本地新闻和城市话题，属于信息密度比较高的一路广播。",
+    "coverImage": "/api/covers/sz-news-898.svg",
+    "accentColor": "#7c3aed",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022416/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "深圳",
+      "新闻",
+      "资讯"
+    ]
+  },
+  {
+    "id": "sz-traffic-1062",
+    "name": "深圳交通广播 FM106.2",
+    "group": "深圳",
+    "city": "深圳",
+    "frequency": "FM 106.2",
+    "tagline": "深圳通勤路况和出行陪伴",
+    "description": "深圳本地车主很适合收藏的一路，主要覆盖路况、交通和城市生活服务信息。",
+    "coverImage": "/api/covers/sz-traffic-1062.svg",
+    "accentColor": "#6366f1",
+    "streams": [
+      {
+        "label": "主源",
+        "url": "https://lhttp.qingting.fm/live/5022430/64k.mp3"
+      }
+    ],
+    "backupStreams": [],
+    "tags": [
+      "深圳",
+      "交通",
+      "路况"
+    ]
+  }
+]

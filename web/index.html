@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>湾区 FM 电台</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="sidebar-heading">
+            <h1>湾区电台</h1>
+            <button id="edit-mode-done" class="done-edit-button" type="button" aria-label="完成排序">完成</button>
+          </div>
+        </div>
+
+        <div class="sidebar-controls">
+          <div id="region-filters" class="region-filter-bar" role="tablist" aria-label="快捷筛选地区"></div>
+        </div>
+
+        <div id="station-groups" class="station-groups" aria-live="polite"></div>
+      </aside>
+
+      <main class="detail-stage">
+        <section class="hero-card" aria-label="当前电台与播放器">
+          <div class="feature-row">
+            <section class="player-panel player-panel-primary">
+              <div class="player-summary">
+                <div class="player-heading">
+                  <p id="player-title" class="player-title">请稍候，正在获取电台信息</p>
+                  <p id="player-tagline" class="player-tagline">数据将从 Go 接口异步拉取。</p>
+                </div>
+                <div id="status-pill" class="status-pill">待加载</div>
+              </div>
+
+              <div class="player-controls">
+                <div class="transport">
+                  <button id="stop-button" class="transport-button" type="button" aria-label="停止">◀◀</button>
+                  <button id="play-toggle" class="play-button" type="button" aria-label="播放">▶</button>
+                  <button id="next-button" class="transport-button" type="button" aria-label="下一台">▶▶</button>
+                </div>
+
+                <div class="player-bar">
+                  <div>
+                    <p class="player-label">频率</p>
+                    <p id="detail-frequency" class="detail-frequency">--</p>
+                  </div>
+                  <label class="volume-control" for="volume-range">
+                    <input id="volume-range" type="range" min="0" max="1" step="0.01" value="0.9" />
+                  </label>
+                </div>
+              </div>
+
+              <p id="player-error" class="player-error" hidden></p>
+            </section>
+
+            <article class="info-card summary-card">
+              <p class="mini-label">电台简介</p>
+              <p id="detail-description" class="detail-description">--</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="info-grid">
+          <article class="info-card">
+            <p class="mini-label">标签</p>
+            <div id="detail-tags" class="tag-list"></div>
+          </article>
+
+          <article class="info-card">
+            <p class="mini-label">播放源</p>
+            <div class="stream-detail">
+              <div>
+                <p class="stream-key">当前源</p>
+                <p id="stream-label" class="stream-value">主源</p>
+              </div>
+              <div>
+                <p class="stream-key">备用源</p>
+                <p id="backup-count" class="stream-value">0</p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <audio id="radio-player" preload="none"></audio>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
